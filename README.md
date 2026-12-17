@@ -1,6 +1,10 @@
-Abderraouffe Larbi, Chargé Achat & MGX, FECO Information Technology
+Abderraouffe Larbi
 
-Portfolio | LinkedIn | Bordj Bou Arréridj, Algeria
+Chargé Achat & MGX · FECO Information Technology
+
+Bordj Bou Arréridj, Algeria
+
+Portfolio LinkedIn
 
 I coordinate procurement and general services (MGX) at FECO Information Technology. My work covers local and international sourcing, supplier evaluation, and the processes that make each purchase documented and traceable.
 
@@ -20,12 +24,18 @@ Process improvement	Workflow formalisation, Six Sigma fundamentals, ISO 9001:201
 Systems	Odoo ERP, Excel, Power BI, Google Sheets, Notion, n8n
 Experience
 
-Chargé Achat & MGX, FECO Information Technology
-May 2026 to present (in purchasing since March 2026)
+Chargé Achat & MGX · FECO Information Technology
+<sub>May 2026 to present (in purchasing since March 2026)</sub>
 
-Sales Executive, FECO Information Technology
-October 2025 to May 2026
+Sales Executive · FECO Information Technology
+<sub>October 2025 to May 2026</sub>
 
+Certification and languages
+Certification: Six Sigma White Belt, CSSC
+Languages: Arabic, French, English
+Writing
+
+Supply Chain & Co is my personal LinkedIn newsletter: practical notes on procurement, MGX and supply chain operations. Find it on my profile.
 Certification and languages
 
 Six Sigma White Belt, CSSC
